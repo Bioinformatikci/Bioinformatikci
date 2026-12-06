@@ -14,7 +14,7 @@ MSc student in Bioinformatics and Systems Biology at Gebze Technical University.
   A skipped-exon workflow for AD vs control RNA-seq data with high-confidence event tables and selected sashimi plots. CI checks the published tables against their summaries.
 
 - [Bioinformatics Portfolio Projects](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects)  
-  Selected projects, including an interactive [iMAT tool](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects/tree/main/imat-tool) and a [synthetic iMAT workflow](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects/tree/main/splicing-pathogenicity-imat-demo). Each project lists its status and an output to inspect.
+  Selected projects, including a browser-based [iMAT tool](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects/tree/main/imat-tool) ([Linux AppImage download](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects/releases/tag/imat-tool-v1.0.1)) and a [synthetic iMAT workflow](https://github.com/Bioinformatikci/bioinformatics-portfolio-projects/tree/main/splicing-pathogenicity-imat-demo). Each project lists its status and an output to inspect.
 
 ## Metabolic Modeling
 
